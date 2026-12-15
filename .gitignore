@@ -1,0 +1,12 @@
+# Secretos y credenciales: NUNCA subir
+.env
+*.pem
+*.key
+credentials
+.aws/
+
+# Archivos generados
+__pycache__/
+*.zip
+.DS_Store
+node_modules/
