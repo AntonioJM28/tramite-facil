@@ -4,9 +4,9 @@ Copiloto accesible que guía paso a paso en trámites digitales. Sube una foto d
 
 **Reto 3: Impacto Social** (Código Facilito x AWS)
 
-- **Demo en línea:** [PEGAR URL DE AMPLIFY]
+- **Demo en línea:** (https://twxjon9g01--tramite-facil.amplify.app)
 - **Video de presentación (máx. 5 min):** [PEGAR ENLACE]
-- **Autor:** Antonio Miranda ([LinkedIn](https://www.linkedin.com/in/antoniomirandajm) · [GitHub](https://github.com/AntonioJM28))
+- **Autor:** Antonio Miranda ([LinkedIn](https://www.linkedin.com/in/antoniomirandajm) · [GitHub](https://github.com/AntonioJM28/tramite-facil))
 
 ## El problema
 
